@@ -1,0 +1,13 @@
+Date,Product,Category,Quantity,Unit_Price,Unit_Cost,Stock
+2026-01-05,Laptop,Electronics,2,120000,105000,7
+2026-01-12,Mobile,Electronics,5,50000,42000,4
+2026-01-20,Headphones,Accessories,12,2000,1200,3
+2026-02-03,Keyboard,Accessories,8,2500,1600,10
+2026-02-11,Mouse,Accessories,15,1000,600,2
+2026-02-18,Laptop,Electronics,1,120000,105000,6
+2026-03-02,Mobile,Electronics,4,50000,42000,3
+2026-03-09,Headphones,Accessories,10,2000,1200,8
+2026-03-17,Keyboard,Accessories,6,2500,1600,4
+2026-03-25,Mouse,Accessories,20,1000,600,12
+2026-04-04,Laptop,Electronics,3,120000,105000,5
+2026-04-15,Mobile,Electronics,6,50000,42000,9
